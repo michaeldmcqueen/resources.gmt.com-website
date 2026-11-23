@@ -11,9 +11,9 @@ inputs:
 
 * Nonperishable canned food items
 
-**Cincinnati, OH:**
+**Cincinnati, OH:** These supplies will be donated to a food pantry in New Richmond, OH.
 
-* Nonperishable canned food items
+* Nonperishable food items
 
 **Loveland, CO:** These supplies will be donated to HighPointe to support their adult day center services for those with disabilities.
 
@@ -27,4 +27,7 @@ inputs:
 
 **Springfield, VA:** Coming soon!
 
-**Wheaton, IL:** Coming soon!
+**Wheaton, IL:** These supplies will be donated to the People's Resource Center in DuPage County.
+
+* Nonperishable food items: canned vegetables, canned fruit, brown rice, mac and cheese, meals in a can, baking ingredients, hearty/chunky soups, and dried beans
+* Personal hygiene products: feminine products, deodorant, lotion, hand sanitizer, soaps, shampoo, conditioner, face wash, toothpaste, toothbrushes, floss, and bandages
