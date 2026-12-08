@@ -9,7 +9,14 @@ inputs:
 ---
 ### **Battle Lake, MN:**
 
-Coming soon!
+We will be sending community gifts to the Little Free Libraries and food pantries around the community.
+
+* Children's books
+* Swim diapers
+* Shelf-stable snacks
+* Canned goods
+* Toothbrushes
+* Basic hygiene items
 
 ### **Belle, WV:**
 
