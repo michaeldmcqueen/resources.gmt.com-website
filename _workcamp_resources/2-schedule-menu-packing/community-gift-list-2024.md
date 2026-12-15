@@ -80,14 +80,6 @@ We will be sending community gifts to the DIG Furniture Bank.
 * Food foil / wrap
 * Glass cleaner
 
-### **Osceola, IA:**
-
-We will be sending community gifts to the Clarke Schools Food Pantry.
-
-* Nonperishable food: oil, dry rice, dried beans (pinto, red kidney, navy, black), pancake mix, pancake syrup, baking mixes (cake, cookies, etc.), grape jelly, ramen noodles, cereal, Maseca (corn flour), chile de arbol, granola bars
-* Canned goods: corn, mixed vegetables, mixed fruit, peas, tuna, canned chicken, jalapenos, SpaghettiOs, ravioli, pasta sauce, pasta
-* Hygiene and cleaning products: sanitary napkins, toothpaste, toothbrushes, shampoo, soap, baby wipes, diapers (sizes 4-5 and 6), laundry soap, disinfectant wipes, dish soap, paper products (toilet paper, paper towels, napkins)
-
 ### **Springfield, IL:**
 
 Coming soon!
