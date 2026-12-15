@@ -94,7 +94,9 @@ Coming soon!
 
 ### **Westfield, IN:**
 
-Coming soon!
+We will be sending community gifts to the CrossRoads Food Pantry.
+
+* Nonperishable food items
 
 ### **Winchester, KY:**
 
