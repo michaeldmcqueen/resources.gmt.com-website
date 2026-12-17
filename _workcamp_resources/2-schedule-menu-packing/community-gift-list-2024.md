@@ -82,7 +82,14 @@ We will be sending community gifts to the DIG Furniture Bank.
 
 ### **Springfield, IL:**
 
-Coming soon!
+We will be sending community gifts to Inner City Mission.
+
+* Trash bags
+* Coffee and coffee filters
+* Toilet paper
+* Paper towels
+* Personal hygiene items, such as body wash, deodorant, shampoo, toothpaste and washcloths
+* Shelf-stable snacks
 
 ### **Westfield, IN:**
 
